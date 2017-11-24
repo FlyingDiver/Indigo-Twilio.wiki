@@ -1,13 +1,21 @@
 # Twilio
 
-Plugin for the Indigo Home Automation system.
+This [Indigo](http://www.indigodomo.com/) plugin integrates [Twilio](http://www.twilio.com) as an [Indigo](http://www.indigodomo.com/docs/overview) custom device . This enables sending and receiving SMS and MMS messages from Indigo.  In addition, this plugin enables outbound voice calls with recorded messages.
 
-This plugin uses the Twilio service to send and receive SMS messages.
+Check out the [full documentation](https://github.com/IndigoDomotics/Indigo-Twilio/wiki) for a complete description of how to use the plugin. You can always get the latest release directly from the [GitHub repo](https://github.com/IndigoDomotics/Indigo-Twilio/releases) or from the [Indigo Plugin Store](http://www.indigodomo.com/pluginstore/).
 
 The twilio Python library is now included with the plugin and does not need to be installed separately.  If you have previously installed the library and want to remove it, enter the following command.  You will need to enter your administrator password. This is totally optional.
 
 	sudo pip uninstall twilio
 	
+### Installation Instructions
+
+1. Download latest release [here](https://github.com/IndigoDomotics/rachio-indigo/releases).
+2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_configuring_plugin_settings_permanently_removing_plugins).
+
+### Usage
+
+To configure the plugin, you need an account with Twilio.  A trial account is free.  See https://www.twilio.com/pricing.
 
 ### Immediate Notifications
 
