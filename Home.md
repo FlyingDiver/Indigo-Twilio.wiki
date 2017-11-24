@@ -17,6 +17,21 @@ The twilio Python library is now included with the plugin and does not need to b
 
 To configure the plugin, you need an account with Twilio.  A trial account is free.  See https://www.twilio.com/pricing.
 
+Set up a Twilio account:
+
+1. Go to https://www.twilio.com/try-twilio
+1. Fill out form.  I don't think it really matters what you pick in the menus.
+1. You need to provide a phone number that can receive SMS messages.  Enter the verification code you get.
+1. When you get to the Console, click on the home icon at the top left.
+1. Record the SID and Token from this screen.
+1. Scroll down to the "# Phone Numbers" section, click on it.
+1. Click on "Get Started"
+1. Click on "Get your first Twilio phone number"
+1. Pick a number.  By default, I think it gives you numbers near the number you used to verify your account.  Make sure you get one that has SMS, MMS, and Voice capability.
+1. Record that number.   This number will be yours as long as you want it, but you're limited in what you can do with it as long as your account is a Trial account.
+
+Now that you have an SID, Token, and Twilio number, you can configure the plugin and create a Twilio device.  You create one device for each Twilio number assigned to your account.  Most users will only have one number, but more is certainly possible (and not very expensive).
+
 ### Immediate Notifications
 
 I've figured out how to process incoming SMS messages via Twilio without polling. In my testing, Indigo was getting the SMS content about 3 seconds after the SMS was sent to the Twilio number.
