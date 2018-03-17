@@ -32,23 +32,4 @@ Set up a Twilio account:
 
 Now that you have an SID, Token, and Twilio number, you can configure the plugin and create a Twilio device.  You create one device for each Twilio number assigned to your account.  Most users will only have one number, but more is certainly possible (and not very expensive).
 
-
-### Broadcast Messages
-
-    MessageType: messageReceived 
-    Returns dictionary:
-    {
-    	'messageFrom':  	<text string>,
-		'messageTo': 		<text string>,
-		'messageText': 		<text string>
-	}
-	
-    MessageType: messageSent 
-    Returns dictionary:
-    {
-    	'messageFrom':  	<text string>,
-		'messageTo': 		<text string>,
-		'messageText': 		<text string>
-	}
-	
 **PluginID**: com.flyingdiver.indigoplugin.twilio
