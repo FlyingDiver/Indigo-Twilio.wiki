@@ -7,10 +7,10 @@ Sending SMS messages is scriptable:
 
 As is placing a voice call:
 
-[code]twilio = "com.flyingdiver.indigoplugin.twilio"
-twilioPlugin = indigo.server.getPlugin(twilio)
-if twilioPlugin.isEnabled():
-   twilioPlugin.executeAction("voiceCall", deviceId=XXXXXXX,  props={'smsTo':'+12125550123', 'bucket':'<hold music bucket>'})[/code]
+    twilio = "com.flyingdiver.indigoplugin.twilio"
+    twilioPlugin = indigo.server.getPlugin(twilio)
+    if twilioPlugin.isEnabled():
+        twilioPlugin.executeAction("voiceCall", deviceId=XXXXXXX,  props={'smsTo':'+12125550123', 'bucket':'<hold music bucket>'})
 
 <hold music bucket> can be any one of the following, or some other Twilio compatible S3 storage bucket.
 
