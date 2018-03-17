@@ -14,14 +14,12 @@ As is placing a voice call:
 
 <hold music bucket> can be any one of the following, or some other Twilio compatible S3 storage bucket.
 
-[list]
-"com.twilio.music.ambient"
-"com.twilio.music.classical"
-"com.twilio.music.electronica"
-"com.twilio.music.guitars"
-"com.twilio.music.newage"
-"com.twilio.music.rock"
-"com.twilio.music.soft-rock"
-[/list]
+* "com.twilio.music.ambient"
+* "com.twilio.music.classical"
+* "com.twilio.music.electronica"
+* "com.twilio.music.guitars"
+* "com.twilio.music.newage"
+* "com.twilio.music.rock"
+* "com.twilio.music.soft-rock"
 
 This action uses the Twilio holdmusic Twimlet: https://www.twilio.com/labs/twimlets/holdmusic
