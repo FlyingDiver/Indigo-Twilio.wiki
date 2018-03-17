@@ -1,9 +1,9 @@
 Sending SMS messages is scriptable:
 
-   twilio = "com.flyingdiver.indigoplugin.twilio"
-   twilioPlugin = indigo.server.getPlugin(twilio)
-   if twilioPlugin.isEnabled():
-      twilioPlugin.executeAction("sendSMS", deviceId=XXXXXXX,  props={'smsTo':'+12125550123', 'smsMessage':'Put something interesting here.'})
+    twilio = "com.flyingdiver.indigoplugin.twilio"
+    twilioPlugin = indigo.server.getPlugin(twilio)
+    if twilioPlugin.isEnabled():
+       twilioPlugin.executeAction("sendSMS", deviceId=XXXXXXX,  props={'smsTo':'+12125550123', 'smsMessage':'Put something interesting here.'})
 
 As is placing a voice call:
 
