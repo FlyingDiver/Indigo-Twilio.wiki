@@ -12,11 +12,14 @@ You must have a working Twilio account with the Twilio plugin already configured
 4. Drag a "Make Outgoing Call" widget to the field.
 5. Drag a connection from the Trigger's REST API output to the input of the call_1 widget (top left corner).
 6. Drag a "Gather Input on Call" widget to the field.
-7. Drag a connection from the call_1 "Answered" output to the input of gather_ new widget (top left corner).
+7. Drag a connection from the call_1 "Answered" output to the input of gather_1 widget.
 8. Enter "This is Indigo.  Press or say 1 or 2." (or similar) in the TEXT TO SAY box.
 9. Set "STOP GATHERING AFTER" to 1 digit.
 1. Drag an "HTTP Request" widget to the field.
-7. Drag a connection from the call_1 "Answered" output to the input of gather_ new widget (top left corner).
-
+7. Drag a connection from the gather_1 "User Pressed Keys" output to the input of http_1 widget.
+1. Set the Request Method of gather_1 to GET.
+2. Enter the request URL.  It will be similar to "http://<user>:<password>@your.ddns.domain:5555/setvar", depending on the setup of the HTTPd plugin.
+3. Add two HTTP Parameters.  First is "twilio_auth", "{{flow.data.auth}}". Second is "Twilio_option", "{{widgets.gather_1.Digits}}".  If you've renamed the gather_1 widget to something else, change the value string as well.  Both of the keys here can be changed, it will just effect the names of the variables created/set by the HTTPd plugin.
+4. Optionally, add "Say/Play" widgets to the Success and Fail output connections to read a message to the user.
 
 ![Flow Diagram](https://github.com/FlyingDiver/WikiDocs/blob/master/Flow%20Diagram.jpg)
