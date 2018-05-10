@@ -29,3 +29,7 @@ Go back to the Twilio Studio Dashboard.  Copy the SID for the Flow you just crea
 In Indigo, create an Action Group with a Twilio "Place Flow Request" action in it.  Specify the phone number to be called, and paste in the SID you copied from the Twilio dashboard.
 
 Execute the Action Group.
+
+If all goes well, you will get two new variables in the HTTPd folder:  httpd_twilio_auth and httpd_twilio_option.  Use these to execute whatever Indigo actions you want.
+
+When I have time I will update this page to include speech recognition for the Gather step.
