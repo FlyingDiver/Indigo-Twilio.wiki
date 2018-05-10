@@ -23,3 +23,9 @@ You must have a working Twilio account with the Twilio plugin already configured
 4. Optionally, add "Say/Play" widgets to the Success and Fail output connections to read a message to the user.
 
 ![Flow Diagram](https://github.com/FlyingDiver/WikiDocs/blob/master/Flow%20Diagram.jpg)
+
+Go back to the Twilio Studio Dashboard.  Copy the SID for the Flow you just created.
+
+In Indigo, create an Action Group with a Twilio "Place Flow Request" action in it.  Specify the phone number to be called, and paste in the SID you copied from the Twilio dashboard.
+
+Execute the Action Group.
