@@ -18,7 +18,7 @@ You must have a working Twilio account with the Twilio plugin already configured
 1. Drag an "HTTP Request" widget to the field.
 7. Drag a connection from the gather_1 "User Pressed Keys" output to the input of http_1 widget.
 1. Set the Request Method of gather_1 to GET.
-2. Enter the request URL.  It will be similar to "http://username:password@your.ddns.domain:5555/setvar", depending on the setup of the HTTPd plugin.
+2. Enter the request URL.  Depending on the setup of the HTTPd plugin, it will be similar to "http://username:password@your.ddns.domain:5555/setvar".
 3. Add two HTTP Parameters.  First is "twilio_auth", "{{flow.data.auth}}". Second is "twilio_option", "{{widgets.gather_1.Digits}}".  If you've renamed the gather_1 widget to something else, change the value string as well.  Both of the keys here can be changed, it will just effect the names of the variables created/set by the HTTPd plugin.
 4. Optionally, add "Say/Play" widgets to the Success and Fail output connections to read a message to the user.
 
