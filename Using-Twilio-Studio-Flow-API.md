@@ -24,11 +24,11 @@ You must have a working Twilio account with the Twilio plugin already configured
 
 ![Flow Diagram](https://github.com/FlyingDiver/WikiDocs/blob/master/Flow%20Diagram.jpg)
 
-Go back to the Twilio Studio Dashboard.  Copy the SID for the Flow you just created.
+5. Go back to the Twilio Studio Dashboard.  Copy the SID for the Flow you just created.
 
-In Indigo, create an Action Group with a Twilio "Place Flow Request" action in it.  Specify the phone number to be called, and paste in the SID you copied from the Twilio dashboard.
+6. In Indigo, create an Action Group with a Twilio "Place Flow Request" action in it.  Specify the phone number to be called, and paste in the SID you copied from the Twilio dashboard.
 
-Execute the Action Group.
+7. Execute the Action Group.
 
 If all goes well, you will get two new variables in the HTTPd folder:  httpd_twilio_auth and httpd_twilio_option.  Use these to execute whatever Indigo actions you want.
 
