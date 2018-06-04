@@ -13,7 +13,7 @@ You must have a working Twilio account with the Twilio plugin already configured
 5. Drag a connection from the Trigger's REST API output to the input of the call_1 widget (top left corner).
 6. Drag a "Gather Input on Call" widget to the field.
 7. Drag a connection from the call_1 "Answered" output to the input of gather_1 widget.
-8. Enter "This is Indigo.  Press or say 1 or 2." (or similar) in the TEXT TO SAY box.
+8. Enter "{{flow.data.message}}" in the TEXT TO SAY box.  This will be the contents of the message field in the Twilio action.
 9. Set "STOP GATHERING AFTER" to 1 digit.
 1. Drag an "HTTP Request" widget to the field.
 7. Drag a connection from the gather_1 "User Pressed Keys" output to the input of http_1 widget.
