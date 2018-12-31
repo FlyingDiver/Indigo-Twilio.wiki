@@ -1,6 +1,15 @@
-I've figured out how to process incoming SMS messages via Twilio without polling. In my testing, Indigo was getting the SMS content about 3 seconds after the SMS was sent to the Twilio number.
+There are two methods for getting immediate notifications in Indigo for incoming SMS messages.  The first uses the [HTTPd Plugin](http://www.indigodomo.com/pluginstore/62/).  This method requires setting up port forwarding on your router, but does not require entering your Indigo remote access username and password in the Twilio console.
 
-This method requires that your Indigo installation is accessible via HTTP. I did my testing using the Indigo Reflector. You may be able to get this to work with direct connections using port mapping, but I don't do that so I might not be able to help. This also requires that you have your Indigo remote login credentials (username and password) stored on the Twilio servers. I deemed this acceptable since I can use HTTPS to connect from Twilio to the reflector, and the reflector uses an encrypted connection to Indigo.
+Go to your Twilo phone number dashboard: https://www.twilio.com/console/phone-numbers/dashboard. Click on the Twilio number you want notifications for. Under Messaging, make sure it's configured for Webhooks/TwiML. Then enter: 
+
+https://\<httpd_user>:\<httpd_password>@\<ddns name>:<httpd_port>/broadcast/name=twilioCheck
+
+in the URL field with "HTTP GET" selected. Put in your HTTPd plugin username and password, and the DDNS name or static IP for your home router.
+
+Now, anytime an inbound SMS is received by the Twilio servers, that URL will be fetched. That will cause HTTPd plugin to sent a broadcast message to all plugins that register for it (which the Twilio plugin does starting with version 7.2.0).  Receipt of the "twilioCheck" message will cause the Twilio plugin to check all numbers for new messages.
+
+
+The second method requires that your Indigo installation is accessible via HTTP. I did my testing using the Indigo Reflector. You may be able to get this to work with direct connections using port mapping, but I don't do that so I might not be able to help. This also requires that you have your Indigo remote login credentials (username and password) stored on the Twilio servers. I deemed this acceptable since I can use HTTPS to connect from Twilio to the reflector, and the reflector uses an encrypted connection to Indigo.
 
 First, you need to install a Indigo Web Server (IWS) plugin. The Twilio plugin includes a simple IWS plugin. After downloading the new plugin, copy the "twilio" folder to your /Library/Application Support/Perceptive Automation/Indigo X/IndigoWebServer/plugins directory. 
 
