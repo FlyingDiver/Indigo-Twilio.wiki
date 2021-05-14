@@ -1,3 +1,5 @@
+#  *** UNDER REVISION ***
+
 There are two methods for getting immediate notifications in Indigo for incoming SMS messages.  The first uses the [HTTPd-2 Plugin](http://www.indigodomo.com/pluginstore/222/).  This method requires setting up port forwarding on your router, but does not require entering your Indigo remote access username and password in the Twilio console.  The second method uses the Indigo Reflector service, which does not require port forwarding on your router.  But it does require storing your Indigo remote access credentials on the Twilio servers.
 
 ### Immediate Notifications using the HTTPd-2 plugin
