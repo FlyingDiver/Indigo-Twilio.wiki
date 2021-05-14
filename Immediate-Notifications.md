@@ -4,7 +4,7 @@ There are two methods for getting immediate notifications in Indigo for incoming
 
 Go to your Twilo phone number dashboard: https://www.twilio.com/console/phone-numbers/dashboard. Click on the Twilio number you want notifications for. Under Messaging, make sure it's configured for Webhooks/TwiML. Then enter: 
 
-`https://\<httpd_user>:\<httpd_password>@\<ddns name>:<httpd_port>/setvar&twilio_ping=yes`
+`https://<httpd_user>:<httpd_password>@<ddns name>:<httpd_port>/setvar&twilio_ping=yes`
 
 in the URL field with "HTTP GET" selected. Put in your HTTPd plugin username and password, and the DDNS name or static IP for your home router.
 
@@ -24,7 +24,7 @@ Create a variable called "twilio\_ping", set it to "False". Then set up a trigge
 
 Next, go to your Twilo phone number dashboard: https://www.twilio.com/console/phone-numbers/dashboard. Click on the Twilio number you want notifications for. Under Messaging, make sure it's configured for Webhooks/TwiML. For inbound messages, use
 
-`https://\<user>:\<password>@\<reflector>.indigodomo.net/twilio/ping`
+`https://<user>:<password>@<reflector>.indigodomo.net/twilio/ping`
 
 in the URL field with "HTTP GET" selected. Put in your Indigo remote access username and password, and your reflector subdomain name.
 
