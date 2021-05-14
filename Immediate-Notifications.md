@@ -2,11 +2,16 @@ There are two methods for getting immediate notifications in Indigo for incoming
 
 ### Immediate Notifications using the HTTPd-2 plugin
 
+Set up the HTTPd-2 plugin per it's GitHub page.  Create a server device (http or https) per the instructions.  Set up port forwarding as required for that server's port.
+
 Go to your Twilo phone number dashboard: https://www.twilio.com/console/phone-numbers/dashboard. Click on the Twilio number you want notifications for. Under Messaging, make sure it's configured for Webhooks/TwiML. Then enter: 
 
 `https://<httpd_user>:<httpd_password>@<ddns name>:<httpd_port>/setvar&twilio_ping=yes`
 
-in the URL field with "HTTP GET" selected. Put in your HTTPd plugin username and password, and the DDNS name or static IP for your home router.
+in the URL field with "HTTP GET" selected. Put in your HTTPd-2 plugin username and password, and the DDNS name or static IP for your home router.  Make sure you're using the username/password pair specifically for the HTTPd-2 device, not the ones for the Indigo server.
+
+Then set up a trigger for that HTTPd-2 device's twilio_ping state changing to "yes". In the actions for the trigger, execute the Twilio "Check for Messages" action, and then set the twilio_ping variable to False (or anything other than True, really).
+
 
 Now, anytime an inbound SMS is received by the Twilio servers, that URL will be fetched. That will cause HTTPd plugin to sent a broadcast message to all plugins that register for it (which the Twilio plugin does starting with version 7.2.0).  Receipt of the "twilioCheck" message will cause the Twilio plugin to check all numbers for new messages.
 
