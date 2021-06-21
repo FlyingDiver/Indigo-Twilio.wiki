@@ -18,4 +18,6 @@ Then set up a trigger for that HTTPd-2 device's MessageSid state having any chan
 
 ### Immediate Notifications using the Indigo Reflector
 
-This section will be revised after Indigo 2021.1 is released.
+Use this URL to trigger a check messages action.  Change USERNAME, PASSWORD, and YOUR-REFLECTOR to the appropriate strings for your installation.
+
+`https://USERNAME:PASSWORD@YOUR-REFLECTOR.indigodomo.net/message/com.flyingdiver.indigoplugin.twilio/check_messages`
